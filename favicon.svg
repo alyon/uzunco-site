@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <style>
-    path { fill: #DF0B3E; }
-    @media (prefers-color-scheme: dark) { path { fill: #FF8097; } }
+    path { fill: #2548B8; }
+    @media (prefers-color-scheme: dark) { path { fill: #9DBAFF; } }
   </style>
   <!-- At 16px: y=8 aligns to 2px, the arms are 3px, and the open joint is 2px. -->
-  <path fill="#DF0B3E" d="M8 8H20V40Q20 48 28 48V60Q8 60 8 40ZM44 8H56V40L44 60H36V48L44 36Z" />
+  <path fill="#2548B8" d="M8 8H20V40Q20 48 28 48V60Q8 60 8 40ZM44 8H56V40L44 60H36V48L44 36Z" />
 </svg>
